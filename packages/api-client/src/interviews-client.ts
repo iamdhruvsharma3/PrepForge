@@ -72,7 +72,7 @@ export class InterviewsClient {
   completeSession(interviewId: string): Promise<InterviewSessionDetailResponse> {
     return this.httpClient.post(
       `/interviews/${interviewId}/complete`,
-      undefined,
+      {},
       interviewSessionDetailResponseSchema,
     );
   }
